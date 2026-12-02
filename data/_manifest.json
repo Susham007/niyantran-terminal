@@ -1,22 +1,21 @@
 {
-  "updated": "2026-12-01T08:02:58.911Z",
+  "updated": "2026-12-02T09:42:05.092Z",
   "feeds": {
     "conflict": {
       "label": "Conflict Wire (GDELT)",
-      "ok": false,
-      "count": 174,
-      "ms": 33941,
-      "updated": "2026-11-30T17:42:33.940Z",
+      "ok": true,
+      "count": 175,
+      "ms": 22066,
+      "updated": "2026-12-02T09:41:58.679Z",
       "source": "GDELT 2.0 DOC API (free, no key)",
-      "error": "fetch failed",
-      "lastTried": "2026-12-01T08:02:52.694Z"
+      "error": null
     },
     "news": {
       "label": "News Desks (RSS)",
       "ok": true,
       "count": 40,
-      "ms": 1325,
-      "updated": "2026-12-01T08:02:54.019Z",
+      "ms": 1628,
+      "updated": "2026-12-02T09:42:00.309Z",
       "source": "RSS: The Hindu, The Wire, Scroll, OCCRP",
       "error": null
     },
@@ -24,8 +23,8 @@
       "label": "Markets (OHLC)",
       "ok": true,
       "count": 8,
-      "ms": 86,
-      "updated": "2026-12-01T08:02:54.106Z",
+      "ms": 112,
+      "updated": "2026-12-02T09:42:00.422Z",
       "source": "Yahoo Finance chart API (delayed, fair-use)",
       "error": null
     },
@@ -33,17 +32,17 @@
       "label": "Parliament Bills (sansad.in)",
       "ok": false,
       "count": 0,
-      "ms": 4804,
+      "ms": 4670,
       "updated": null,
       "source": "",
       "error": "bills source unreachable/changed — Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON | Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON (verify endpoint against a live sansad.in response)",
-      "lastTried": "2026-12-01T08:02:58.910Z"
+      "lastTried": "2026-12-02T09:42:05.092Z"
     }
   },
-  "startedAt": "2026-12-01T08:02:18.753Z",
+  "startedAt": "2026-12-02T09:41:36.614Z",
   "summary": {
     "total": 4,
-    "ok": 2,
-    "failed": 2
+    "ok": 3,
+    "failed": 1
   }
 }
