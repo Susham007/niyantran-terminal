@@ -1,21 +1,22 @@
 {
-  "updated": "2026-12-08T17:24:51.049Z",
+  "updated": "2026-12-09T03:00:37.717Z",
   "feeds": {
     "conflict": {
       "label": "Conflict Wire (GDELT)",
-      "ok": true,
+      "ok": false,
       "count": 16,
-      "ms": 26083,
+      "ms": 33940,
       "updated": "2026-12-08T17:24:44.170Z",
       "source": "GDELT 2.0 DOC API (free, no key)",
-      "error": null
+      "error": "fetch failed",
+      "lastTried": "2026-12-09T03:00:31.045Z"
     },
     "news": {
       "label": "News Desks (RSS)",
       "ok": true,
       "count": 40,
-      "ms": 1410,
-      "updated": "2026-12-08T17:24:45.580Z",
+      "ms": 1382,
+      "updated": "2026-12-09T03:00:32.426Z",
       "source": "RSS: The Hindu, The Wire, Scroll, OCCRP",
       "error": null
     },
@@ -23,8 +24,8 @@
       "label": "Markets (OHLC)",
       "ok": true,
       "count": 8,
-      "ms": 271,
-      "updated": "2026-12-08T17:24:45.852Z",
+      "ms": 103,
+      "updated": "2026-12-09T03:00:32.529Z",
       "source": "Yahoo Finance chart API (delayed, fair-use)",
       "error": null
     },
@@ -32,17 +33,17 @@
       "label": "Parliament Bills (sansad.in)",
       "ok": false,
       "count": 0,
-      "ms": 5197,
+      "ms": 5187,
       "updated": null,
       "source": "",
       "error": "bills source unreachable/changed — Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON | Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON (verify endpoint against a live sansad.in response)",
-      "lastTried": "2026-12-08T17:24:51.049Z"
+      "lastTried": "2026-12-09T03:00:37.717Z"
     }
   },
-  "startedAt": "2026-12-08T17:24:18.087Z",
+  "startedAt": "2026-12-09T02:59:57.104Z",
   "summary": {
     "total": 4,
-    "ok": 3,
-    "failed": 1
+    "ok": 2,
+    "failed": 2
   }
 }
